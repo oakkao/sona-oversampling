@@ -57,33 +57,33 @@ X_res, y_res = SONA(X_scaled, y_train, min_label=1, random_state=0)
 
 All 23 datasets of the imbalanced-learn benchmark collection (Ding, 2011; Zenodo DOI [10.5281/zenodo.61452](https://doi.org/10.5281/zenodo.61452)) with at most 12,000 instances and 300 features. The rule was fixed before the experiments; it excludes `isolet` (617 features), `letter_img`, `webpage` and `protein_homo`. Datasets are loaded with `imblearn.datasets.fetch_datasets()`; minority = label 1.
 
-| Dataset | n | d | N_min | IR | Source |
-|---------|--:|--:|------:|---:|--------|
-| ecoli | 336 | 7 | 35 | 8.60 | UCI |
-| libras_move | 360 | 90 | 24 | 14.00 | UCI |
-| arrhythmia | 452 | 278 | 25 | 17.08 | UCI |
-| spectrometer | 531 | 93 | 45 | 10.80 | UCI |
-| oil | 937 | 49 | 41 | 21.85 | Kubat et al. (1998) |
-| solar_flare_m0 | 1389 | 32 | 68 | 19.43 | UCI |
-| yeast_me2 | 1484 | 8 | 51 | 28.10 | UCI |
-| car_eval_34 | 1728 | 21 | 134 | 11.90 | UCI |
-| car_eval_4 | 1728 | 21 | 65 | 25.58 | UCI |
-| us_crime | 1994 | 100 | 150 | 12.29 | UCI |
-| scene | 2407 | 294 | 177 | 12.60 | LIBSVM (Boutell et al., 2004) |
-| yeast_ml8 | 2417 | 103 | 178 | 12.58 | LIBSVM (Elisseeff & Weston, 2001) |
-| ozone_level | 2536 | 72 | 73 | 33.74 | UCI |
-| sick_euthyroid | 3163 | 42 | 293 | 9.80 | UCI |
-| thyroid_sick | 3772 | 52 | 231 | 15.33 | UCI |
-| abalone | 4177 | 10 | 391 | 9.68 | UCI |
-| abalone_19 | 4177 | 10 | 32 | 129.53 | UCI |
-| wine_quality | 4898 | 11 | 183 | 25.77 | UCI |
-| optical_digits | 5620 | 64 | 554 | 9.14 | UCI |
-| satimage | 6435 | 36 | 626 | 9.28 | UCI |
-| coil_2000 | 9822 | 85 | 586 | 15.76 | UCI |
-| pen_digits | 10992 | 16 | 1055 | 9.42 | UCI |
-| mammography | 11183 | 6 | 260 | 42.01 | Woods et al. (1993) |
+| Dataset | n | d | N_min | IR | Source | DOI |
+|---------|--:|--:|------:|---:|--------|-----|
+| ecoli | 336 | 7 | 35 | 8.60 | UCI Ecoli | [10.24432/C5388M](https://doi.org/10.24432/C5388M) |
+| libras_move | 360 | 90 | 24 | 14.00 | UCI Libras Movement | [10.24432/C5GC82](https://doi.org/10.24432/C5GC82) |
+| arrhythmia | 452 | 278 | 25 | 17.08 | UCI Arrhythmia | [10.24432/C5BS32](https://doi.org/10.24432/C5BS32) |
+| spectrometer | 531 | 93 | 45 | 10.80 | UCI Low Resolution Spectrometer | [10.24432/C5B02R](https://doi.org/10.24432/C5B02R) |
+| oil | 937 | 49 | 41 | 21.85 | Kubat et al. (1998) | [10.1023/A:1007452223027](https://doi.org/10.1023/A:1007452223027) ¹ |
+| solar_flare_m0 | 1389 | 32 | 68 | 19.43 | UCI Solar Flare | [10.24432/C5530G](https://doi.org/10.24432/C5530G) |
+| yeast_me2 | 1484 | 8 | 51 | 28.10 | UCI Yeast | [10.24432/C5KG68](https://doi.org/10.24432/C5KG68) |
+| car_eval_34 | 1728 | 21 | 134 | 11.90 | UCI Car Evaluation | [10.24432/C5JP48](https://doi.org/10.24432/C5JP48) |
+| car_eval_4 | 1728 | 21 | 65 | 25.58 | UCI Car Evaluation | [10.24432/C5JP48](https://doi.org/10.24432/C5JP48) |
+| us_crime | 1994 | 100 | 150 | 12.29 | UCI Communities and Crime | [10.24432/C53W3X](https://doi.org/10.24432/C53W3X) |
+| scene | 2407 | 294 | 177 | 12.60 | LIBSVM (Boutell et al., 2004) | [10.1016/j.patcog.2004.03.009](https://doi.org/10.1016/j.patcog.2004.03.009) ¹ |
+| yeast_ml8 | 2417 | 103 | 178 | 12.58 | LIBSVM (Elisseeff & Weston, 2001) | – ² |
+| ozone_level | 2536 | 72 | 73 | 33.74 | UCI Ozone Level Detection | [10.24432/C5NG6W](https://doi.org/10.24432/C5NG6W) |
+| sick_euthyroid | 3163 | 42 | 293 | 9.80 | UCI Thyroid Disease | [10.24432/C5D010](https://doi.org/10.24432/C5D010) |
+| thyroid_sick | 3772 | 52 | 231 | 15.33 | UCI Thyroid Disease | [10.24432/C5D010](https://doi.org/10.24432/C5D010) |
+| abalone | 4177 | 10 | 391 | 9.68 | UCI Abalone | [10.24432/C55C7W](https://doi.org/10.24432/C55C7W) |
+| abalone_19 | 4177 | 10 | 32 | 129.53 | UCI Abalone | [10.24432/C55C7W](https://doi.org/10.24432/C55C7W) |
+| wine_quality | 4898 | 11 | 183 | 25.77 | UCI Wine Quality | [10.24432/C56S3T](https://doi.org/10.24432/C56S3T) |
+| optical_digits | 5620 | 64 | 554 | 9.14 | UCI Optical Recognition of Handwritten Digits | [10.24432/C50P49](https://doi.org/10.24432/C50P49) |
+| satimage | 6435 | 36 | 626 | 9.28 | UCI Statlog (Landsat Satellite) | [10.24432/C55887](https://doi.org/10.24432/C55887) |
+| coil_2000 | 9822 | 85 | 586 | 15.76 | UCI Insurance Company Benchmark (COIL 2000) | [10.24432/C5630S](https://doi.org/10.24432/C5630S) |
+| pen_digits | 10992 | 16 | 1055 | 9.42 | UCI Pen-Based Recognition of Handwritten Digits | [10.24432/C5MG6K](https://doi.org/10.24432/C5MG6K) |
+| mammography | 11183 | 6 | 260 | 42.01 | Woods et al. (1993) | [10.1117/12.148696](https://doi.org/10.1117/12.148696) ¹ |
 
-n: instances, d: features, N_min: minority instances, IR: imbalance ratio.
+n: instances, d: features, N_min: minority instances, IR: imbalance ratio. ¹ Not in the UCI repository; DOI of the original publication. ² No DOI available; included in the Zenodo collection above.
 
 The 2-D study uses three synthetic datasets from scikit-learn (double circles, two moons, two Gaussian clusters), each with 425 majority and 75 minority points.
 
