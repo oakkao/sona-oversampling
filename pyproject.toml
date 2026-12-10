@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "sona_oversampling"
-version = "0.2.0"
+version = "1.0.0"
 authors = [
   { name="Supakit Sroynam", email="6534467323@student.chula.ac.th" },
 ]
